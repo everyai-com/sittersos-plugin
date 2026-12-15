@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sittersos": {
+      "type": "http",
+      "url": "https://sitter-sos.magicteams.ai/mcp"
+    }
+  }
+}

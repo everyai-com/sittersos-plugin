@@ -1,0 +1,32 @@
+{
+  "name": "sittersos",
+  "version": "1.0.0",
+  "description": "Plan babysitting and costs: estimate sitting cost, split cost between families, compare sitters, sitter vetting checklist, build house info sheet, draft sitter request.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://sitter-sos.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/sittersos-plugin",
+  "license": "MIT",
+  "keywords": [
+    "between",
+    "build",
+    "checklist",
+    "compare",
+    "cost",
+    "draft",
+    "estimate",
+    "families",
+    "house",
+    "info",
+    "request",
+    "sheet",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "SitterSOS",
+  "documentationUrl": "https://sitter-sos.magicteams.ai/",
+  "supportUrl": "https://sitter-sos.magicteams.ai/support",
+  "privacyPolicyUrl": "https://sitter-sos.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://sitter-sos.magicteams.ai/terms"
+}

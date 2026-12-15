@@ -1,0 +1,14 @@
+{
+  "name": "sittersos",
+  "description": "SitterSOS: Plan babysitting and costs.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "sittersos",
+      "source": "./",
+      "description": "Plan babysitting and costs: estimate sitting cost, split cost between families, compare sitters, sitter vetting checklist, build house info sheet, draft sitter request."
+    }
+  ]
+}
